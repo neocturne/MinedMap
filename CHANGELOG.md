@@ -2,6 +2,13 @@
 
 ## [Unreleased] - ReleaseDate
 
+### Added
+
+- Added support for Minecraft versions up to 26.4
+
+  Added new block and biome types and support for the per-block biome data
+  of Minecraft 26.4.
+
 ## [2.9.0] - 2026-11-06
 
 ### Added
