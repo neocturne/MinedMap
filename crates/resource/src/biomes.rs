@@ -59,6 +59,7 @@ pub const BIOMES: &[(&str, Biome)] = &[
 	("frozen_peaks", Biome::new(-70, 90)),
 	("frozen_river", Biome::new(0, 50).water([57, 56, 201])),
 	("grove", Biome::new(-20, 80)),
+	("ice_caves", Biome::new(0, 0).water([20, 85, 155])),
 	("ice_spikes", Biome::new(0, 50)),
 	("jagged_peaks", Biome::new(-70, 90)),
 	("jungle", Biome::new(95, 90)),
