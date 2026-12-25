@@ -1379,6 +1379,16 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		},
 	),
 	(
+		"brittle_ice",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([145, 183, 253]),
+			},
+			sign_material: None,
+		},
+	),
+	(
 		"brown_banner",
 		ConstBlockType {
 			block_color: BlockColor {
@@ -1680,6 +1690,46 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 	),
 	(
 		"calcite",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([223, 224, 220]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"calcite_pillar",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([220, 221, 219]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"calcite_slab",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([223, 224, 220]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"calcite_stairs",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([223, 224, 220]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"calcite_wall",
 		ConstBlockType {
 			block_color: BlockColor {
 				flags: make_bitflags!(BlockFlag::{Opaque}),
@@ -2069,6 +2119,16 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		},
 	),
 	(
+		"chiseled_packed_ice",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([137, 168, 237]),
+			},
+			sign_material: None,
+		},
+	),
+	(
 		"chiseled_polished_blackstone",
 		ConstBlockType {
 			block_color: BlockColor {
@@ -2114,6 +2174,16 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 			block_color: BlockColor {
 				flags: make_bitflags!(BlockFlag::{Opaque}),
 				color: Color([223, 214, 170]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"chiseled_soulshale",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([33, 78, 78]),
 			},
 			sign_material: None,
 		},
@@ -5029,6 +5099,26 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		},
 	),
 	(
+		"ice_crystal",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([165, 195, 251]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"icicle",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([155, 186, 248]),
+			},
+			sign_material: None,
+		},
+	),
+	(
 		"infested_chiseled_stone_bricks",
 		ConstBlockType {
 			block_color: BlockColor {
@@ -5193,7 +5283,7 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		ConstBlockType {
 			block_color: BlockColor {
 				flags: make_bitflags!(BlockFlag::{Opaque}),
-				color: Color([93, 64, 47]),
+				color: Color([112, 71, 49]),
 			},
 			sign_material: None,
 		},
@@ -7469,6 +7559,46 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 		},
 	),
 	(
+		"packed_ice_brick_slab",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([133, 165, 237]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"packed_ice_brick_stairs",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([133, 165, 237]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"packed_ice_brick_wall",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([133, 165, 237]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"packed_ice_bricks",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([133, 165, 237]),
+			},
+			sign_material: None,
+		},
+	),
+	(
 		"packed_mud",
 		ConstBlockType {
 			block_color: BlockColor {
@@ -8154,6 +8284,86 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 			block_color: BlockColor {
 				flags: make_bitflags!(BlockFlag::{Opaque}),
 				color: Color([53, 48, 56]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"polished_calcite",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([217, 218, 217]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"polished_calcite_brick_slab",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([212, 213, 212]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"polished_calcite_brick_stairs",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([212, 213, 212]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"polished_calcite_brick_wall",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([212, 213, 212]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"polished_calcite_bricks",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([212, 213, 212]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"polished_calcite_slab",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([217, 218, 217]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"polished_calcite_stairs",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([217, 218, 217]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"polished_calcite_wall",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([217, 218, 217]),
 			},
 			sign_material: None,
 		},
@@ -10324,6 +10534,46 @@ pub const BLOCK_TYPES: &[(&str, ConstBlockType)] = &[
 			block_color: BlockColor {
 				flags: make_bitflags!(BlockFlag::{Opaque}),
 				color: Color([249, 254, 254]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"snow_brick_slab",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([238, 248, 248]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"snow_brick_stairs",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([238, 248, 248]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"snow_brick_wall",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([238, 248, 248]),
+			},
+			sign_material: None,
+		},
+	),
+	(
+		"snow_bricks",
+		ConstBlockType {
+			block_color: BlockColor {
+				flags: make_bitflags!(BlockFlag::{Opaque}),
+				color: Color([238, 248, 248]),
 			},
 			sign_material: None,
 		},

@@ -25,7 +25,7 @@ use crate::{
 ///
 /// Increase when the generation of processed regions from region data changes
 /// (usually because of updated resource data)
-pub const REGION_FILE_META_VERSION: FileMetaVersion = FileMetaVersion(14);
+pub const REGION_FILE_META_VERSION: FileMetaVersion = FileMetaVersion(15);
 
 /// MinedMap map tile data version number
 ///
@@ -37,7 +37,7 @@ pub const MAP_FILE_META_VERSION: FileMetaVersion = FileMetaVersion(0);
 ///
 /// Increase when the generation of lightmap tiles from region data changes
 /// (usually because of updated resource data)
-pub const LIGHTMAP_FILE_META_VERSION: FileMetaVersion = FileMetaVersion(11);
+pub const LIGHTMAP_FILE_META_VERSION: FileMetaVersion = FileMetaVersion(12);
 
 /// MinedMap mipmap data version number
 ///

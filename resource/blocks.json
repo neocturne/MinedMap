@@ -312,6 +312,9 @@
 		"texture": "bricks"
 	},
 	"bricks": {},
+	"brittle_ice": {
+		"texture": "brittle_ice_0"
+	},
 	"brown_banner": null,
 	"brown_bed": null,
 	"brown_candle": null,
@@ -366,6 +369,18 @@
 		"texture": "cake_top"
 	},
 	"calcite": {},
+	"calcite_pillar": {
+		"texture": "calcite_pillar_top"
+	},
+	"calcite_slab": {
+		"texture": "calcite"
+	},
+	"calcite_stairs": {
+		"texture": "calcite"
+	},
+	"calcite_wall": {
+		"texture": "calcite"
+	},
 	"calibrated_sculk_sensor": {
 		"texture": "calibrated_sculk_sensor_top"
 	},
@@ -456,6 +471,7 @@
 	"chiseled_copper": {},
 	"chiseled_deepslate": {},
 	"chiseled_nether_bricks": {},
+	"chiseled_packed_ice": {},
 	"chiseled_polished_blackstone": {},
 	"chiseled_quartz_block": {},
 	"chiseled_red_sandstone": {
@@ -465,6 +481,7 @@
 	"chiseled_sandstone": {
 		"texture": "sandstone_top"
 	},
+	"chiseled_soulshale": {},
 	"chiseled_stone_bricks": {},
 	"chiseled_sulfur": {},
 	"chiseled_tuff": {},
@@ -1015,6 +1032,10 @@
 	"horn_coral_fan": null,
 	"horn_coral_wall_fan": null,
 	"ice": {},
+	"ice_crystal": {},
+	"icicle": {
+		"texture": "icicle_base"
+	},
 	"infested_chiseled_stone_bricks": {
 		"texture": "chiseled_stone_bricks"
 	},
@@ -1522,6 +1543,16 @@
 	},
 	"oxidized_lightning_rod": null,
 	"packed_ice": {},
+	"packed_ice_brick_slab": {
+		"texture": "packed_ice_bricks"
+	},
+	"packed_ice_brick_stairs": {
+		"texture": "packed_ice_bricks"
+	},
+	"packed_ice_brick_wall": {
+		"texture": "packed_ice_bricks"
+	},
+	"packed_ice_bricks": {},
 	"packed_mud": {},
 	"pale_hanging_moss": null,
 	"pale_moss_block": {},
@@ -1672,6 +1703,26 @@
 	},
 	"polished_blackstone_wall": {
 		"texture": "polished_blackstone"
+	},
+	"polished_calcite": {},
+	"polished_calcite_brick_slab": {
+		"texture": "polished_calcite_bricks"
+	},
+	"polished_calcite_brick_stairs": {
+		"texture": "polished_calcite_bricks"
+	},
+	"polished_calcite_brick_wall": {
+		"texture": "polished_calcite_bricks"
+	},
+	"polished_calcite_bricks": {},
+	"polished_calcite_slab": {
+		"texture": "polished_calcite"
+	},
+	"polished_calcite_stairs": {
+		"texture": "polished_calcite"
+	},
+	"polished_calcite_wall": {
+		"texture": "polished_calcite"
 	},
 	"polished_cinnabar": {},
 	"polished_cinnabar_slab": {
@@ -2172,6 +2223,16 @@
 	"snow_block": {
 		"texture": "snow"
 	},
+	"snow_brick_slab": {
+		"texture": "snow_bricks"
+	},
+	"snow_brick_stairs": {
+		"texture": "snow_bricks"
+	},
+	"snow_brick_wall": {
+		"texture": "snow_bricks"
+	},
+	"snow_bricks": {},
 	"soul_campfire": {
 		"texture": "soul_campfire_fire"
 	},
