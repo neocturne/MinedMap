@@ -220,7 +220,8 @@ pub trait Biomes: Debug {
 pub struct BiomesV1_18<'a> {
 	/// Packed biome data
 	///
-	/// Each entry specifies the biome of a 4x4x4 block area.
+	/// Each entry specifies the biome of a 4x4x4 block area, or of a single
+	/// block since Minecraft 26.4.
 	///
 	/// Unlike block type data in [SectionV1_13], biome data is always aligned
 	/// to whole i64 values.
@@ -229,6 +230,9 @@ pub struct BiomesV1_18<'a> {
 	palette: Vec<&'a Biome>,
 	/// Number of bits used for each entry in *biomes*
 	bits: u8,
+	/// Whether *biomes* has one entry per block (Minecraft 26.4+) instead of
+	/// one entry per 4x4x4 block area
+	per_block: bool,
 }
 
 impl<'a> BiomesV1_18<'a> {
@@ -238,12 +242,15 @@ impl<'a> BiomesV1_18<'a> {
 		palette: &'a [String],
 		biome_types: &'a BiomeTypes,
 	) -> Result<(Self, bool)> {
-		let bits = palette_bits(palette.len(), 1, 6).context("Unsupported block palette size")?;
+		let bits = palette_bits(palette.len(), 1, 12).context("Unsupported block palette size")?;
+		let mut per_block = false;
 
 		if let Some(biomes) = biomes {
 			let biomes_per_word = 64 / bits as usize;
 			let expected_length = 64usize.div_ceil(biomes_per_word);
-			if biomes.len() != expected_length {
+			// Minecraft 26.4+: one entry per block
+			per_block = biomes.len() == 4096usize.div_ceil(biomes_per_word);
+			if biomes.len() != expected_length && !per_block {
 				bail!("Invalid section biome data");
 			}
 		}
@@ -266,6 +273,7 @@ impl<'a> BiomesV1_18<'a> {
 				biomes,
 				palette: palette_types,
 				bits,
+				per_block,
 			},
 			has_unknown,
 		))
@@ -283,7 +291,11 @@ impl<'a> BiomesV1_18<'a> {
 		let x = (coords.xz.x.0 >> 2) as usize;
 		let y = (coords.y.0 >> 2) as usize;
 		let z = (coords.xz.z.0 >> 2) as usize;
-		let offset = BN * BN * y + BN * z + x;
+		let offset = if self.per_block {
+			coords.offset()
+		} else {
+			BN * BN * y + BN * z + x
+		};
 
 		let blocks_per_word = 64 / bits;
 		let (word, shift) = div_rem(offset, blocks_per_word);
